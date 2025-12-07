@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <g id="Group_1373734" data-name="Group 1373734" transform="translate(-1170 19968)">
+    <g id="Ellipse_1387" data-name="Ellipse 1387" transform="translate(1170 -19968)" fill="#c1c1c1" stroke="#e8e5e4" strokeWidth="1">
+      <circle cx="12" cy="12" r="12" stroke="none"/>
+      <circle cx="12" cy="12" r="11.5" fill="none"/>
+    </g>
+    <g id="Group_1373582" data-name="Group 1373582" transform="translate(1306 -20025.584)">
+      <rect id="Rectangle_243123" data-name="Rectangle 243123" width="24" height="24" transform="translate(-136 57.583)" fill="#fff" opacity="0"/>
+      <path id="Path_210264" data-name="Path 210264" d="M-112.833,74.916v-2.5a2.5,2.5,0,0,0-2.5-2.5h-3.333a2.5,2.5,0,0,0-2.5,2.5v2.5a.834.834,0,0,0-.833.833v5a.833.833,0,0,0,.833.834h8.333a.833.833,0,0,0,.833-.834v-5A.834.834,0,0,0-112.833,74.916Zm-3.571,4.35a.208.208,0,0,1-.207.234h-.778a.208.208,0,0,1-.207-.234l.1-.77a.829.829,0,0,1-.334-.663A.834.834,0,0,1-117,77a.834.834,0,0,1,.833.834.829.829,0,0,1-.334.663Zm2.321-4.35h-5.833v-2.5a1.251,1.251,0,0,1,1.25-1.25h3.333a1.251,1.251,0,0,1,1.25,1.25Z" transform="translate(-7 -6.166)" fill="#67686D"/>
+    </g>
+  </g>
+</svg>
