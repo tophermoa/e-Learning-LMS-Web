@@ -1,8 +1,11 @@
-# Moleawiz Web
+# e-Learning Web
 
 ## Project Overview
-MoLeaWiz (Mobile Learning Wizard) is a platform for improving competency that is complete with a Learning Management System (LMS) that can be used on any device with Android, iOS and Web-based O/S. This is the version of MoLeaWiz Web.
+e-Learning Web is a platform for improving competency complete with a full Learning Management System (LMS) that can be accessed on Android, iOS, and Web-based devices. This web version also supports streaming SCORM-based learning content and provides seamless integration with Moodle for centralized content management and tracking. This platform is the web version that I developed as part of a project for PT Digital Animasi Asia.
 
+## Demo
+You can access the live demo here:
+👉 https://animated-axolotl-c09c9b.netlify.app
 
 ## Tech Stack
 - React js
@@ -15,7 +18,7 @@ Read our [Getting Started Guide](docs/Getting-Started.md). If any step seems unc
 
 ## Project Structure
 ```
-/moleawiz_web
+/e_learning
 │-- docs/
 │-- public/
 |   |-- assets/

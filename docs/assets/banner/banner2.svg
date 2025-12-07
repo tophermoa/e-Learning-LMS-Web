@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1200 300"
+     width="1200" height="300" role="img" aria-label="e-learning web banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#0b2545"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feOffset dy="6" result="off"/>
+      <feMerge><feMergeNode in="off"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- small dot for trailing animation -->
+    <circle id="dot" r="6" fill="#ffffff" opacity="0.85"/>
+  </defs>
+
+  <style>
+    .bg { fill: url(#bgGrad); }
+    .card {
+      fill: rgba(255,255,255,0.04);
+      stroke: rgba(255,255,255,0.06);
+      stroke-width: 1;
+      rx: 18;
+    }
+    .title {
+      font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 700;
+      font-size: 48px;
+      fill: url(#accent);
+      letter-spacing: 1px;
+      paint-order: stroke fill;
+      stroke: rgba(0,0,0,0.08);
+      stroke-width: 1;
+    }
+    .subtitle {
+      font-family: "Inter", Arial, sans-serif;
+      font-size: 18px;
+      fill: #cfe9ff;
+      opacity: 0.9;
+    }
+    .book { filter: url(#softShadow); }
+
+    /* floating animation for icon */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0px); }
+    }
+    .anim-float { animation: float 4s ease-in-out infinite; transform-origin: center; }
+
+    /* page flip effect (scaleX) */
+    @keyframes pageFlip {
+      0%   { transform: rotateY(0deg); }
+      50%  { transform: rotateY(-12deg); }
+      100% { transform: rotateY(0deg); }
+    }
+    .page { transform-origin: left center; animation: pageFlip 3.6s ease-in-out infinite; }
+
+    /* animated trailing dots */
+    .dot { animation: moveDot 4s linear infinite; opacity: 0.9; }
+    @keyframes moveDot {
+      0% { transform: translateX(-60px) translateY(40px); opacity:0; }
+      10% { opacity:1; }
+      50% { transform: translateX(60px) translateY(0px); opacity:0.8; }
+      100% { transform: translateX(160px) translateY(-20px); opacity:0; }
+    }
+
+    /* subtle shimmer on title */
+    .title-shimmer {
+      fill: none;
+      stroke: url(#accent);
+      stroke-width: 0.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.35;
+      animation: shimmer 3s linear infinite;
+    }
+    @keyframes shimmer {
+      0% { transform: translateX(-120px); opacity:0.3; }
+      50% { transform: translateX(120px); opacity:1; }
+      100% { transform: translateX(360px); opacity:0.3; }
+    }
+
+    /* hover hint if someone opens raw svg in browser */
+    svg:hover .card { fill: rgba(255,255,255,0.06); }
+  </style>
+
+  <!-- background -->
+  <rect class="bg" x="0" y="0" width="1200" height="300" rx="0"/>
+
+  <!-- main card -->
+  <g transform="translate(60,30)">
+    <rect class="card" width="1080" height="240" rx="18"/>
+
+    <!-- left icon: stylized book / module -->
+    <g class="book anim-float" transform="translate(60,50)">
+      <!-- shadow ellipse -->
+      <ellipse cx="0" cy="140" rx="64" ry="12" fill="rgba(0,0,0,0.28)"/>
+      <!-- book base -->
+      <g transform="translate(-20,-20)">
+        <rect x="0" y="0" width="140" height="100" rx="6" fill="#071133"/>
+        <!-- pages: three layered rectangles with pageFlip animation -->
+        <g transform="translate(18,12)">
+          <rect class="page" x="0" y="0" width="76" height="76" rx="4" fill="#08203b" transform-origin="0 38"/>
+          <rect class="page" x="6" y="6" width="70" height="64" rx="3" fill="#0b2a4d" transform-origin="6 38" style="animation-delay: 0.12s"/>
+          <rect class="page" x="12" y="12" width="64" height="52" rx="3" fill="url(#accent)" transform-origin="12 38" style="animation-delay: 0.24s"/>
+        </g>
+        <!-- bookmark -->
+        <polygon points="110,14 118,14 118,46 98,30" fill="#0ea5e9"/>
+      </g>
+    </g>
+
+    <!-- title + subtitle -->
+    <g transform="translate(220,68)">
+      <text class="title" x="0" y="36">e-learning web</text>
+      <text class="title-shimmer" x="0" y="36">e-learning web</text>
+      <text class="subtitle" x="0" y="72">Platform pembelajaran online — modul, kuis, dan progress tracker</text>
+
+      <!-- call-to-action badge -->
+      <g transform="translate(0,96)">
+        <rect x="0" y="0" rx="12" width="220" height="40" fill="#062536" stroke="rgba(255,255,255,0.06)"/>
+        <text x="24" y="26" class="subtitle">Lihat dokumentasi • Mulai belajar</text>
+      </g>
+    </g>
+
+    <!-- animated decorative dots on right -->
+    <g transform="translate(880,48)" opacity="0.9">
+      <use href="#dot" class="dot" transform="translate(0,0)"/>
+      <use href="#dot" class="dot" transform="translate(40,20)" style="animation-delay:0.6s"/>
+      <use href="#dot" class="dot" transform="translate(80,40)" style="animation-delay:1.2s"/>
+    </g>
+  </g>
+</svg>

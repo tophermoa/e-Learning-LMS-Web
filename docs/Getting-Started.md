@@ -14,7 +14,7 @@ Here are several things to prepare for cloning this project to your computer.
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/digimaASIA/moleawiz_web.git
+   git clone https://github.com/tophermoa/e-Learning-LMS-Web.git
    cd your-repo
    ```
 2. Install dependencies:

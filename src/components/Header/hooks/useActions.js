@@ -42,10 +42,6 @@ const useActions = ({ loadingHeader, listJourney, setIsOpenPointHistory }) => {
         const percData = getDataPercipio();
         const logoutUrl = percData.url_logout;
 
-        // Open Percipio logout page in a new tab if URL exists
-        if (logoutUrl) {
-          window.open(logoutUrl, "_blank", "noopener,noreferrer");
-        }
         
         // Clear app-related storage
         clearStorage();
