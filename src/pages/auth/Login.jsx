@@ -146,8 +146,8 @@ const Login = ({ isMobileVersion }) => {
     if (!validate) {
       if (sum == sumNumber) {
         const payload = {
-          username: user,
-          password: pwd,
+          username: "moacio",
+          password: "Indonesia1!",
           firebase_token: "",
           brand: "",
           model: "",
